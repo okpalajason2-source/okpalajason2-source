@@ -1,5 +1,5 @@
 #  About Me:
--  I’m currently exploring **new Python projects and creative ways to visualize data**.  <br>- I’m improving my **coding skills and learning advanced data techniques**.  <br>- I love discussing **tech, Python tricks, and clever ways to solve problems**.  <br>- ⚡ Fun fact: I can make a mean **jollof rice while debugging code** 
+-  I’m currently exploring **new Python projects and creative ways to visualize data**.  <br>- I’m improving my **coding skills and learning advanced data techniques**.  <br>- I love discussing **tech, Python tricks, and clever ways to solve problems**.  <br>- Fun fact: I can make a mean **jollof rice while debugging code** 
 
 
 ## Socials:
